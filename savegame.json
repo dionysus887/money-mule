@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "protagonist": "jessica",
+  "selected_lead": "jessica",
+  "cash": 2000,
+  "capacity": 25,
+  "reputation": 15,
+  "alert": 5.0,
+  "problems": 1,
+  "problem_penalty_mult": 0.75,
+  "turn": 1,
+  "max_turns": 30,
+  "inventory": {},
+  "market_fluctuations": {
+    "cigars": 0.91,
+    "rum": 1.0,
+    "coffee": 0.95,
+    "relics": 1.13,
+    "textiles": 0.93
+  },
+  "market_disruption": "Normal dock traffic.",
+  "factions": {
+    "Biscayne Outfit": 0,
+    "Meridian Club": 0,
+    "Palmetto Crew": 0
+  },
+  "detective_stage": 0,
+  "detective_stance": "untested",
+  "last_event_turn": -99,
+  "story_flags": {
+    "detective_warned": false,
+    "last_event": null,
+    "weekly_salary_paid": 0,
+    "payroll_arrears": 0
+  },
+  "total_earned": 0,
+  "total_shipments": 0,
+  "upgrades_purchased": {
+    "capacity": false,
+    "radio": false,
+    "fast_boat": false
+  },
+  "associates_hired": {
+    "manny": false,
+    "chicho": false,
+    "tiburon": false
+  }
+}
